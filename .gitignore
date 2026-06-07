@@ -1,0 +1,48 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# YOLO Runs & Logs
+runs/
+*.log
+
+# Model Files (terlalu besar untuk GitHub)
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Database
+*.db
+*.sqlite3
+
+# Capture Pelanggaran
+static/captures/*.jpg
+static/captures/*.png
+
+# Video Files (terlalu besar untuk GitHub)
+test_assets/*.mp4
+test_assets/*.avi
+test_assets/*.mov
+*.mp4
+*.avi
+*.mov
+
+# Debug Files
+test_assets/debug_*.jpg
+
+# Temp Files
+*.tmp
+*TEMP*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
